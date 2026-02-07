@@ -100,12 +100,14 @@ h4 {
   }
 
 .layout-desktop .detailPagePrimaryContainer {
+    background-color: transparent;
     display: inline-table;
     z-index: 2;
     left: 5%;
 }
 
 .layout-desktop .detailPageSecondaryContainer {
+    background-color: transparent;
     margin: 0 0 0em 0 !important;
     padding-bottom: 0em !important;
 }
